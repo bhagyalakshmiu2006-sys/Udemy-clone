@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #1c1d1f;
+    color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-bar {
+    width: 40%;
+    padding: 8px;
+}
+
+.nav-links a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.signup {
+    background: white;
+    color: black;
+    padding: 5px 10px;
+}
+
+/* Menu */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #f7f9fa;
+    padding: 10px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Courses */
+.courses {
+    padding: 20px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.course-card {
+    border: 1px solid #ddd;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.course-card img {
+    width: 100%;
+}
+
+.course-card:hover {
+    transform: scale(1.05);
+}
+
+/* Topics */
+.topics {
+    padding: 20px;
+    text-align: center;
+}
+
+.topics input {
+    width: 60%;
+    padding: 10px;
+}
+
+/* Footer */
+.footer {
+    background: #1c1d1f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .search-bar {
+        width: 60%;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+    }
+}
